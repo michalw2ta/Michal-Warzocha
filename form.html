@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Michał Warzocha">
+    <meta name="keywords" content="cuda, wonders, wonder, cud, natura">
+    <link rel="stylesheet" href="styl.css">
+    <title>Ankieta</title>
+    
+</head>
+<body>
+    <header><span id="logo">7 cudów natury</span></header>
+    <nav id="nav-form"><a href="index.html" class="form-a">Powrót na stronę główną</a></nav>
+    <main id="main-form">
+        <form>
+            <label for="opinion">Co sądzisz o cudach natury przedstawionych na mojej stronie?</label>
+            <br>
+            <br>
+            <input type="text" id="opinion" name="opinion">
+            <br>
+            <br>
+            <hr>
+            <span class="form-span">Czy podobała Ci się moja strona?</span>
+            <br>
+            <br>
+            <label for="radio1">Tak</label>
+
+            <input type="radio" id="radio1" name="like" value="yes">
+            <br>
+            <br>
+            <label for="radio2">Nie</label>
+            <input type="radio" id="radio2" name="like" value="no">
+
+            <br><br>
+            <hr>
+            <label for="select">Który cud najbardziej Ci się spodobał?</label>
+            <br><br>
+            <select name="select" id="select">
+                <option value="amazonia">Amazonia</option>
+                <option value="gora">Góra Stołowa</option>
+                <option value="rzeka">Podziemna rzeka</option>
+                <option value="komodo">Komodo</option>
+                <option value="zatoka">Zatoka Ha Long</option>
+                <option value="iguazu">Wodospady Iguazu</option>
+                <option value="wyspy">Wyspy Czedżu</option>
+
+            </select>
+            <br><br>
+            <hr>
+            <label for="myrange">Jak bardzo podobały ci się zdjęcia?</label>
+            <br><br><br>
+            <span class="podo">Nie podobały się</span><input type="range" min="1" max="100" name="range" id="myrange"><span class="podo">Podobały się</span>
+            <br><br>
+            <hr>
+            <label for="mail">Podaj nam swój email, aby otrzymywać powiadomienia.</label>
+            <br><br>
+            <input type="email" id="mail" name="mail">
+            <br><br><br>
+            <input type="submit" value="Wyślij" id="wyslij">
+            <input type="reset" value="Wyczyść" id="reset">
+
+        </form>
+    </main>
+    <footer id="footer-form">Michał Warzocha 2ta</footer>
+</body>
+</html>
